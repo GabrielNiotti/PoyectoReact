@@ -1,0 +1,63 @@
+.contenedorProductos {
+  background-color: #828686; /* Fondo gris claro */
+  padding: 20px;
+  min-height: 100vh;        /* Para que el fondo ocupe toda la pantalla */
+  width: 100%;
+  background-size: cover;
+}
+
+.grilla {
+  display: grid;
+  /* Divide el espacio en columnas. Ejemplo: 4 columnas */
+  grid-template-columns: repeat(4, 1fr); 
+  
+  /* Esto asegura que si hay muchos productos, se creen 2 filas o más */
+  grid-auto-rows: min-content; 
+  
+  gap: 30px;               /* Espacio entre tarjetas */
+  max-width: 1200px;       /* Ancho máximo de la grilla */
+  margin: 0 auto;          /* Centra la grilla en la pantalla */
+}
+.grilla img:hover {
+  transform: scale(1.00);
+  filter: brightness(1.2);
+  box-shadow: 0 10px 20px rgba(0, 212, 255, 0.3);
+}
+
+
+/* Opcional: Si quieres exactamente 2 filas sin importar cuántos productos hay */
+/* Usa grid-template-rows: repeat(2, 1fr); */
+/* --- MEDIA QUERIES --- */
+
+/* Tablets (2 columnas) */
+@media (max-width: 1024px) {
+  .grilla {
+    grid-template-columns: repeat(2, 1fr);
+    justify-content: center;
+    padding: 0 10px; /* Margen interno para que no toque los bordes */
+  }
+}
+
+/* Tablets (481px-768px) */
+@media (max-Width: 768px) {
+.grilla {
+    grid-template-columns: auto; /* Una sola columna estirada */
+    gap: 20px;
+    justify-content: center;
+  }
+
+}
+
+
+/* Móviles (1 columna) */
+@media (max-width: 480px) {
+  .grilla {
+    grid-template-columns: auto; /* Una sola columna estirada */
+    gap: 20px;
+    justify-content: center;
+  }
+  
+  .contenedorProductos {
+    padding: 10px; /* Menos espacio en móvil */
+  }
+}

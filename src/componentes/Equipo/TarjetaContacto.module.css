@@ -1,0 +1,51 @@
+
+.contenedor {
+  /*Asegura espacio justo en la columna de la tarjeta*/
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  padding: 15px;
+  max-width: 450px;
+  background-color: #afdf94;
+  border-radius: 8px;
+  transition: 0.3s ease;
+  margin: 10px;
+}
+
+.contenedor:hover {
+  transform: translateY(-5px);
+}
+
+/*.contactos {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 20px;
+}*/
+
+.foto {
+  /* Tamaño fijo pasa las fotos*/
+  width: 80px;
+  height: 80px;
+
+  /* Foto circular*/
+  border-radius: 50%;
+
+  /*Evita que la imagen se estire*/
+  object-fit: cover;
+
+  /*Centra imagen en contenedor flex*/
+  border: 3px solid red;
+
+  flex-shrink: 0;/*Evita que see aplaste la foto*/
+}
+/*.cardBody {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}*/
+
+.cardBody h6 {
+    padding: 5px 0
+
+}

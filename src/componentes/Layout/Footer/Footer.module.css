@@ -1,0 +1,62 @@
+.footer {
+    background-color: #f8f9fa;
+    padding: 3rem 0;
+    border: 1px solid;
+}
+
+.contenedor-footer {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.equipoGrid {
+    background-color: white !important;
+    color: black !important;
+    display: flex !important; /* Asegura que sea flex */
+    flex-direction: row !important; /* Fuerza la fila */
+    flex-wrap: wrap; 
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+}
+
+/* Apuntamos directamente a lo que sea que Directorio esté renderizando */
+.equipoGrid > div, 
+.equipoGrid article, 
+.equipoGrid section {
+    background-color: #ffffff !important; /* Fondo blanco forzado */
+    color: #333333 !important; /* Texto oscuro para que se lea */
+    padding: 20px;
+    border-radius: 10px;
+    min-width: 200px;
+    flex: 0 1 auto; /* Permite que se pongan uno al lado del otro */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Si Directorio usa una lista interna (ul/li), esto lo arregla */
+.equipoGrid ul {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    justify-content: center;
+    gap: 20px;
+}
+
+.equipoGrid li {
+    background-color: #ffffff !important;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.contenedor-footer h5 {
+    font-size: 2.5rem; /* Tamaño grande */
+    font-weight: bold;   /* Negrita */
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #333;    /* Un color oscuro para que resalte */
+}
+
